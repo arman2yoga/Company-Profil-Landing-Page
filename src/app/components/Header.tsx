@@ -53,15 +53,15 @@ export function Header({ activeSection }: HeaderProps) {
             WhatsApp Sales
           </a>
           <div className="relative">
-            <button
+           {/* <button
               onClick={() => setLangOpen(!langOpen)}
               className="flex items-center gap-1 hover:text-gray-300 transition-colors"
             >
               <Globe className="w-4 h-4" />
               {lang}
               <ChevronDown className="w-3 h-3" />
-            </button>
-            {langOpen && (
+            </button> */}
+            {/*{langOpen && (
               <div className="absolute right-0 top-full mt-1 bg-white text-gray-800 rounded shadow-lg z-50 min-w-[100px]">
                 {["EN", "中文", "ES"].map((l) => (
                   <button
@@ -73,7 +73,7 @@ export function Header({ activeSection }: HeaderProps) {
                   </button>
                 ))}
               </div>
-            )}
+            )}*/}
           </div>
         </div>
       </div>
